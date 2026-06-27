@@ -1,0 +1,28 @@
+SELECT ALL
+
+SELECT * FROM work;
+
+
+
+SELECT Name, email
+
+SELECT name, email FROM work;
+
+
+
+SELECT greather, less and equal
+
+SELECT * FROM work WHERE age > 20;
+
+SELECT * FROM work WHERE age < 20;
+
+SELECT * FROM work WHERE age <> 20;
+
+
+
+
+select between, not null
+
+SELECT * FROM work where salary BETWEEN 20,000 to 40,0000;
+
+SELECT * FROM work where name NOT NULL;
